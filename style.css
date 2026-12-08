@@ -1,0 +1,144 @@
+
+/* Basic CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background-color: #101827;
+    color: white;
+}
+
+/* Header */
+
+header {
+    background-color: #1e293b;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #a78bfa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+/* Sections */
+
+section {
+    padding: 50px;
+    margin: 20px;
+}
+
+section h2 {
+    color: #a78bfa;
+    margin-bottom: 20px;
+}
+
+section p {
+    color: #cccccc;
+    margin-bottom: 15px;
+}
+
+/* Home */
+
+#home {
+    height: 400px;
+    padding-top: 100px;
+}
+
+#home h2 {
+    font-size: 40px;
+}
+
+#home h3 {
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #a78bfa;
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #67e8f9;
+}
+
+/* Skills and Projects */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card h3 {
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background-color: #293750;
+}
+
+.card a {
+    color: #67e8f9;
+    text-decoration: none;
+}
+
+/* Contact */
+
+#contact a {
+    color: #67e8f9;
+    text-decoration: none;
+}
+
+/* Footer */
+
+footer {
+    background-color: #1e293b;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Animation */
+
+.card {
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
